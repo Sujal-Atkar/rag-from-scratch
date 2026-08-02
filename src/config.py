@@ -1,6 +1,6 @@
 # ---------------- PDF ----------------
 
-PDF_PATH = "data/raw/git-cheat-sheet-education.pdf"
+PDF_PATH = "D:\\Github-Projects\\AI_Learning\\RAG\\data\\raw\\SUJAL _CV.pdf"
 
 # -------------- Chunking -------------
 

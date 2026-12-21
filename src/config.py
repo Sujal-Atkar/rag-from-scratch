@@ -5,8 +5,9 @@ PDF_PATH = "D:\\Github-Projects\\AI_Learning\\RAG\\data\\raw\\SUJAL _CV.pdf"
 # -------------- Chunking -------------
 
 CHUNK_SIZE = 500
+CHUNK_OVERLAP = 100
 
-# ------------ Embedding -------------
+# ------------ Embedding -------------  wnfinqpo
 
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 

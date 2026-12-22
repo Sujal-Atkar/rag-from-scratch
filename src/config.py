@@ -20,6 +20,7 @@ COLLECTION_NAME = "git_notes"
 # ------------ Retrieval -------------
 
 TOP_K = 3
+DISTANCE_THRESHOLD = 0.7
 
 # ------------GEMINI-API---------------
 MODEL_NAME = "gemini-3.1-flash-lite"

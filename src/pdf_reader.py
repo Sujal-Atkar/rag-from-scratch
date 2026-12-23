@@ -11,7 +11,10 @@ def reader(pdf_path: str) -> str:
 
     for page_num in range(document.page_count):
         page = document.load_page(page_num)
-        full_text += page.get_text()
+        page_text = page.get_text("text")
+        if not isinstance(page_text, str):
+            raise TypeError(f"Expected text from PDF page {page_num + 1}")
+        full_text += page_text
 
     document.close()
 

@@ -1,11 +1,14 @@
 from retrieval import retrieve
+from context_builder import build_context
 from prompt import build_prompt
 from gemini import generate
 
 def rag(question):
-    context = retrieve(question)
+    retrieved_chunks = retrieve(question)
 
-    prompt = build_prompt(question,context)
+    context = build_context(retrieved_chunks)
+
+    prompt = build_prompt(question, context)
 
     answer = generate(prompt)
 

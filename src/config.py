@@ -1,6 +1,6 @@
 # ---------------- PDF ----------------
 
-PDF_PATH = "D:\\Github-Projects\\AI_Learning\\RAG\\data\\raw\\SUJAL _CV.pdf"
+PDF_PATH = "D:\\Github-Projects\\AI_Learning\\RAG\\data\\raw\\Codevita_Erro_Msg.pdf"
 
 # -------------- Chunking -------------
 
